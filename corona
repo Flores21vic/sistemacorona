@@ -1,0 +1,6 @@
+imprimir(circular de corona)
+radio_ma = flotar(aporte("Radio alcalde de ingrese"))
+radio_me = flotar(aporte("ingrese radio menor"))
+area = 3.14(radio_ma*2   radio_me*2)
+imprimir("resultados")
+imprimir("Àrea:",àrea)
